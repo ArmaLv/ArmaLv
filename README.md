@@ -4,9 +4,9 @@
 
 **Game systems developer · tool maker · solo dev**
 
-[![Website](https://img.shields.io/badge/Portfolio-armalv.github.io-E4BA5E?style=for-the-badge&logo=githubpages&logoColor=0D1117&labelColor=0D1117)](https://armalv.github.io/)
-[![itch.io](https://img.shields.io/badge/itch.io-armalatv-E4BA5E?style=for-the-badge&logo=itchdotio&logoColor=0D1117&labelColor=0D1117)](https://armalatv.itch.io/)
-[![ArtStation](https://img.shields.io/badge/ArtStation-armalatv-E4BA5E?style=for-the-badge&logo=artstation&logoColor=0D1117&labelColor=0D1117)](https://www.artstation.com/armalatv)
+[![Website](https://img.shields.io/badge/Portfolio-armalv.github.io-E396AC?style=for-the-badge&logo=githubpages&logoColor=0D1117&labelColor=0D1117)](https://armalv.github.io/)
+[![itch.io](https://img.shields.io/badge/itch.io-armalatv-E396AC?style=for-the-badge&logo=itchdotio&logoColor=0D1117&labelColor=0D1117)](https://armalatv.itch.io/)
+[![ArtStation](https://img.shields.io/badge/ArtStation-armalatv-E396AC?style=for-the-badge&logo=artstation&logoColor=0D1117&labelColor=0D1117)](https://www.artstation.com/armalatv)
 
 </div>
 
@@ -14,11 +14,26 @@
 
 ## About
 
-I build gameplay systems and small, focused tools — mostly in Unity with C#, with the occasional web utility on the side. I care about clean, reusable components and software that stays out of the user's way. When I'm not writing code, I'm working on pixel and visual art.
+<table>
+<tr>
+<td width="172" valign="top">
+
+<a href="https://armalv.github.io/"><img src="Assets/BookMark-Banner.svg" width="150" alt="About me · visit my site" /></a>
+
+</td>
+<td valign="top">
+
+I build gameplay systems and small, focused tools · mostly in Unity with C#, with the occasional web utility on the side. I care about clean, reusable components and software that stays out of the user's way. When I'm not writing code, I'm working on pixel and visual art.
 
 - **Focus:** Unity game systems, developer tools, UI
 - **Currently learning:** Unity internals · Blender · Pixel Composer · visual & musical art
 - **Open to:** collaboration on game and tooling projects
+
+&nbsp;&nbsp;↳ **[Step into the full story → armalv.github.io](https://armalv.github.io/)**
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -45,18 +60,19 @@ I build gameplay systems and small, focused tools — mostly in Unity with C#, w
 
 <div align="center">
 
-[![FlexibleGridLayout](https://github-readme-stats.vercel.app/api/pin/?username=ArmaLv&repo=FlexibleGridLayout&title_color=E4BA5E&icon_color=E4BA5E&text_color=c9d1d9&bg_color=0D1117&border_color=E4BA5E)](https://github.com/ArmaLv/FlexibleGridLayout)
-[![DialogueSystem](https://github-readme-stats.vercel.app/api/pin/?username=ArmaLv&repo=DialogueSystem&title_color=E4BA5E&icon_color=E4BA5E&text_color=c9d1d9&bg_color=0D1117&border_color=E4BA5E)](https://github.com/ArmaLv/DialogueSystem)s
+[![FlexibleGridLayout](https://github-readme-stats.vercel.app/api/pin/?username=ArmaLv&repo=FlexibleGridLayout&title_color=E396AC&icon_color=E396AC&text_color=c9d1d9&bg_color=0D1117&border_color=E396AC)](https://github.com/ArmaLv/FlexibleGridLayout)
+[![DialogueSystem](https://github-readme-stats.vercel.app/api/pin/?username=ArmaLv&repo=DialogueSystem&title_color=E396AC&icon_color=E396AC&text_color=c9d1d9&bg_color=0D1117&border_color=E396AC)](https://github.com/ArmaLv/DialogueSystem)
+
 </div>
 
 **Highlights**
 
-- **[FlexibleGridLayout](https://github.com/ArmaLv/FlexibleGridLayout)** — a smarter, more flexible grid layout component for Unity UI. *(C#)*
-- **[DialogueSystem](https://github.com/ArmaLv/DialogueSystem)** — a dialogue system for 2D Unity games: branching lines, portraits, and conversation flow logic.
-- **[Colors / Palette.exe](https://github.com/ArmaLv/Colors)** — a browser-based color toolkit for extracting palettes from images, swapping image colors, and managing reusable palettes. *(JavaScript)*
-- **[SyncYomi-LibraryView](https://github.com/ArmaLv/SyncYomi-LibraryView)** — a tiny, single-file local web UI for a self-hosted SyncYomi server on Windows. *(Python)*
+- **[FlexibleGridLayout](https://github.com/ArmaLv/FlexibleGridLayout)** · a smarter, more flexible grid layout component for Unity UI. *(C#)*
+- **[DialogueSystem](https://github.com/ArmaLv/DialogueSystem)** · a dialogue system for 2D Unity games: branching lines, portraits, and conversation flow logic.
+- **[Colors / Palette.exe](https://github.com/ArmaLv/Colors)** · a browser-based color toolkit for extracting palettes from images, swapping image colors, and managing reusable palettes. *(JavaScript)*
+- **[SyncYomi-LibraryView](https://github.com/ArmaLv/SyncYomi-LibraryView)** · a tiny, single-file local web UI for a self-hosted SyncYomi server on Windows. *(Python)*
 
-> More work-in-progress — games and tools — surfaces on [itch.io](https://armalatv.itch.io/) and [ArtStation](https://www.artstation.com/armalatv).
+> More work-in-progress · games and tools · surfaces on [itch.io](https://armalatv.itch.io/) and [ArtStation](https://www.artstation.com/armalatv).
 
 ---
 
@@ -64,13 +80,13 @@ I build gameplay systems and small, focused tools — mostly in Unity with C#, w
 
 <div align="center">
 
-![Arma's GitHub stats](https://github-readme-stats.vercel.app/api?username=ArmaLv&show_icons=true&title_color=E4BA5E&icon_color=E4BA5E&text_color=c9d1d9&bg_color=0D1117&border_color=E4BA5E)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ArmaLv&layout=compact&title_color=E4BA5E&text_color=c9d1d9&bg_color=0D1117&border_color=E4BA5E)
+![Arma's GitHub stats](https://github-readme-stats.vercel.app/api?username=ArmaLv&show_icons=true&title_color=E396AC&icon_color=E396AC&text_color=c9d1d9&bg_color=0D1117&border_color=E396AC)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ArmaLv&layout=compact&title_color=E396AC&text_color=c9d1d9&bg_color=0D1117&border_color=E396AC)
 
 <br/>
 
-![Followers](https://img.shields.io/github/followers/ArmaLv?style=for-the-badge&logo=github&color=E4BA5E&logoColor=E4BA5E&labelColor=0D1117)
-![Profile views](https://komarev.com/ghpvc/?username=ArmaLv&style=for-the-badge&color=E4BA5E&label=VIEWS)
+![Followers](https://img.shields.io/github/followers/ArmaLv?style=for-the-badge&logo=github&color=E396AC&logoColor=E396AC&labelColor=0D1117)
+![Profile views](https://komarev.com/ghpvc/?username=ArmaLv&style=for-the-badge&color=E396AC&label=VIEWS)
 
 </div>
 
@@ -82,7 +98,7 @@ I build gameplay systems and small, focused tools — mostly in Unity with C#, w
 
 If my work is useful to you, you can support it over a coffee.
 
-[![Buy me a coffee](https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-E4BA5E?style=for-the-badge&logo=ko-fi&logoColor=0D1117&labelColor=0D1117)](https://ko-fi.com/ArmaLatv)
+[![Buy me a coffee](https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-E396AC?style=for-the-badge&logo=ko-fi&logoColor=0D1117&labelColor=0D1117)](https://ko-fi.com/ArmaLatv)
 
 <br/>
 
